@@ -49,10 +49,10 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 - Neural Networks – Juan José Montenegro
 
 **Roles de equipo**
-• Líder de proyecto: Juan Pablo Junco 
-• Líder de negocio: Cristian Caro
-• Líder de datos: Juan Pablo Junco
-• Líder de analítica: Juan José Montenegro
+* Líder de proyecto: Juan Pablo Junco 
+* Líder de negocio: Cristian Caro
+* Líder de datos: Juan Pablo Junco
+* Líder de analítica: Juan José Montenegro
 
 **Retos**
 
