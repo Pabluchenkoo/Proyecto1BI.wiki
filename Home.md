@@ -18,10 +18,11 @@ Técnicas usadas:
 A lo largo del documento word se harán comentarios de para qué se usaron esas técnicas.
 
 Algoritmos usados:
--Logistic Regression
--Random Forest
--Neural Networks
-A lo largo del documento se explicará por qué se definieron estos algoritmos y cómo funcionan.
+- Logistic Regression
+- Random Forest
+- Neural Networks
+
+A lo largo del documento word se explicará por qué se definieron estos algoritmos y cómo funcionan.
 
 **Organización y rol dentro de ella que se beneficia con la oportunidad definida**
 - **Ministerio de Comercio, Industria y Turismo de Colombia:** Podría utilizar los resultados del análisis para comprender mejor qué características de los sitios turísticos atraen a los turistas y cómo estas características pueden influir en el turismo en diferentes regiones del país.
