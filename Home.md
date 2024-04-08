@@ -9,12 +9,12 @@ La oportunidad de negocio consiste en mejorar la atracción turística en Colomb
 Un algoritmo de clasificación es una técnica de aprendizaje automático que se utiliza para categorizar o etiquetar datos en diferentes clases o categorías. Este modelo se utiliza luego para asignar automáticamente clases a nuevos ejemplos basándose en sus características. En este caso, queremos asignar la calificación de cada uno de los reviews recibidos dentro de un rango de 1-5.
 
 Técnicas usadas:
--Evaluar caracteres sin representación ASCII & puntuación
--Unicidad, Completitud, Consistencia y Validez
--Tokenización
--Lematización
--Normalización
-A lo largo del documento se harán comentarios de para qué se usaron esas técnicas.
+- Evaluar caracteres sin representación ASCII & puntuación
+- Unicidad, Completitud, Consistencia y Validez
+- Tokenización
+- Lematización
+- Normalización
+A lo largo del documento word se harán comentarios de para qué se usaron esas técnicas.
 
 Algoritmos usados:
 -Logistic Regression
