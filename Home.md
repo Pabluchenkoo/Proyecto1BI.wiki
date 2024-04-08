@@ -14,6 +14,7 @@ Técnicas usadas:
 - Tokenización
 - Lematización
 - Normalización
+
 A lo largo del documento word se harán comentarios de para qué se usaron esas técnicas.
 
 Algoritmos usados:
