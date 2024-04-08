@@ -63,14 +63,14 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 * El uso de librerías fue un reto ya que encontramos varias formas de hacer ciertos métodos y cada forma tenía su leve diferencia.
 
 **Resolución de retos**
-• No pudimos resolver el bajo resultado de las métricas para los diferentes modelos, pero planteamos un posible camino de mejora basado en los resultados de cada modelo.
-• Los problemas de librerías los solucionamos viendo las más usadas.
-• Para el tema de decidir qué y cómo hacerlo. Tratamos de mantener las cosas simples sin probar la infinidad de posibles soluciones que hay afuera sino las más usadas.
-• Para evaluar la calidad de los algoritmos se probaron variando los rangos de definición de los hiperparámetros y cambiando el método tokenizador y de lematización. Al final, nos quedamos con los que nos dieron mejores métricas.
+* No pudimos resolver el bajo resultado de las métricas para los diferentes modelos, pero planteamos un posible camino de mejora basado en los resultados de cada modelo.
+* Los problemas de librerías los solucionamos viendo las más usadas.
+* Para el tema de decidir qué y cómo hacerlo. Tratamos de mantener las cosas simples sin probar la infinidad de posibles soluciones que hay afuera sino las más usadas.
+* Para evaluar la calidad de los algoritmos se probaron variando los rangos de definición de los hiperparámetros y cambiando el método tokenizador y de lematización. Al final, nos quedamos con los que nos dieron mejores métricas.
 
 **Mejoras para la siguiente entrega**
-• Seguir las recomendaciones de nuestras validadoras de Estadística: Usar más gráficas para presentar los resultados y mantener un lenguaje no muy técnico.
-• Preguntar a expertos como los profesores o monitores si las métricas de nuestros modelos tienen sentido. 
-• Explorar en la documentación cómo mejorar este tipo de algoritmos.
+* Seguir las recomendaciones de nuestras validadoras de Estadística: Usar más gráficas para presentar los resultados y mantener un lenguaje no muy técnico.
+* Preguntar a expertos como los profesores o monitores si las métricas de nuestros modelos tienen sentido. 
+* Explorar en la documentación cómo mejorar este tipo de algoritmos.
 
 Video: https://youtu.be/xHs-veX8CaA 
