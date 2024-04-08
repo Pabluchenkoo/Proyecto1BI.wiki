@@ -56,11 +56,11 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 
 **Retos**
 
-• Ver exactamente cómo se realizaba la lematización. La duda que tuvimos fue si era hecha de manera correcta y si el lenguaje generado era mejor o no. 
-• Nos dimos cuenta que desde los diferentes algoritmos nunca pasamos una precisión conjunta de 0.6. Nos pareció bajo, pero después de muchos intentos no parecía subir mucho.
-• Era complejo de entender el hecho que definir de la forma más ajustada posible los hiperparámetros no ayudaba al modelo. 
-• Al hacer búsquedas por intentet de qué hacer y cómo, hay tantas cosas y formas de. Esto aplica para la parte de entendimiento y procesamiento, en donde se podían usar cosas como: smote para desbalanceo de clases, lasso para regularizar modelos añadiendo penalizaciones a modelos con resultados de clasificación extremadamente malos, ej: clasificar un comentario como 1 cuando es 5.
-• El uso de librerías fue un reto ya que encontramos varias formas de hacer ciertos métodos y cada forma tenía su leve diferencia.
+* Ver exactamente cómo se realizaba la lematización. La duda que tuvimos fue si era hecha de manera correcta y si el lenguaje generado era mejor o no. 
+* Nos dimos cuenta que desde los diferentes algoritmos nunca pasamos una precisión conjunta de 0.6. Nos pareció bajo, pero después de muchos intentos no parecía subir mucho.
+* Era complejo de entender el hecho que definir de la forma más ajustada posible los hiperparámetros no ayudaba al modelo. 
+* Al hacer búsquedas por intentet de qué hacer y cómo, hay tantas cosas y formas de. Esto aplica para la parte de entendimiento y procesamiento, en donde se podían usar cosas como: smote para desbalanceo de clases, lasso para regularizar modelos añadiendo penalizaciones a modelos con resultados de clasificación extremadamente malos, ej: clasificar un comentario como 1 cuando es 5.
+* El uso de librerías fue un reto ya que encontramos varias formas de hacer ciertos métodos y cada forma tenía su leve diferencia.
 
 **Resolución de retos**
 • No pudimos resolver el bajo resultado de las métricas para los diferentes modelos, pero planteamos un posible camino de mejora basado en los resultados de cada modelo.
