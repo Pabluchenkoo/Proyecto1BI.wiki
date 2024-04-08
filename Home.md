@@ -64,3 +64,5 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 • Seguir las recomendaciones de nuestras validadoras de Estadística: Usar más gráficas para presentar los resultados y mantener un lenguaje no muy técnico.
 • Preguntar a expertos como los profesores o monitores si las métricas de nuestros modelos tienen sentido. 
 • Explorar en la documentación cómo mejorar este tipo de algoritmos.
+
+Video: https://youtu.be/xHs-veX8CaA 
