@@ -55,6 +55,7 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 • Líder de analítica: Juan José Montenegro
 
 **Retos**
+
 • Ver exactamente cómo se realizaba la lematización. La duda que tuvimos fue si era hecha de manera correcta y si el lenguaje generado era mejor o no. 
 • Nos dimos cuenta que desde los diferentes algoritmos nunca pasamos una precisión conjunta de 0.6. Nos pareció bajo, pero después de muchos intentos no parecía subir mucho.
 • Era complejo de entender el hecho que definir de la forma más ajustada posible los hiperparámetros no ayudaba al modelo. 
