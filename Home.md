@@ -37,30 +37,30 @@ Por un lado, nos comentaron que les gustaron los ejemplos cotidianos. Por otro l
 
 La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones del qué hacer y cómo hacerlo las hicimos juntos con el fin de que cada integrante pueda implementar el algoritmo, teniendo en cuenta mismo formato de los datos. Tiempo tomado: 3-5 hrs no continuas. 
 **Algoritmos **
--	Logistic Regression – Juan Pablo Junco
--	Random Forest – Cristian Caro
--	Neural Networks – Juan José Montenegro
+- Logistic Regression – Juan Pablo Junco
+- Random Forest – Cristian Caro
+- Neural Networks – Juan José Montenegro
 
 **Roles de equipo**
-•	Líder de proyecto: Juan Pablo Junco 
-•	Líder de negocio: Cristian Caro
-•	Líder de datos: Juan Pablo Junco
-•	Líder de analítica: Juan José Montenegro
+• Líder de proyecto: Juan Pablo Junco 
+• Líder de negocio: Cristian Caro
+• Líder de datos: Juan Pablo Junco
+• Líder de analítica: Juan José Montenegro
 
 **Retos**
-•	Ver exactamente cómo se realizaba la lematización. La duda que tuvimos fue si era hecha de manera correcta y si el lenguaje generado era mejor o no. 
-•	Nos dimos cuenta que desde los diferentes algoritmos nunca pasamos una precisión conjunta de 0.6. Nos pareció bajo, pero después de muchos intentos no parecía subir mucho.
-•	Era complejo de entender el hecho que definir de la forma más ajustada posible los hiperparámetros no ayudaba al modelo. 
-•	Al hacer búsquedas por intentet de qué hacer y cómo, hay tantas cosas y formas de. Esto aplica para la parte de entendimiento y procesamiento, en donde se podían usar cosas como: smote para desbalanceo de clases, lasso para regularizar modelos añadiendo penalizaciones a modelos con resultados de clasificación extremadamente malos, ej: clasificar un comentario como 1 cuando es 5.
-•	El uso de librerías fue un reto ya que encontramos varias formas de hacer ciertos métodos y cada forma tenía su leve diferencia.
+• Ver exactamente cómo se realizaba la lematización. La duda que tuvimos fue si era hecha de manera correcta y si el lenguaje generado era mejor o no. 
+• Nos dimos cuenta que desde los diferentes algoritmos nunca pasamos una precisión conjunta de 0.6. Nos pareció bajo, pero después de muchos intentos no parecía subir mucho.
+• Era complejo de entender el hecho que definir de la forma más ajustada posible los hiperparámetros no ayudaba al modelo. 
+• Al hacer búsquedas por intentet de qué hacer y cómo, hay tantas cosas y formas de. Esto aplica para la parte de entendimiento y procesamiento, en donde se podían usar cosas como: smote para desbalanceo de clases, lasso para regularizar modelos añadiendo penalizaciones a modelos con resultados de clasificación extremadamente malos, ej: clasificar un comentario como 1 cuando es 5.
+• El uso de librerías fue un reto ya que encontramos varias formas de hacer ciertos métodos y cada forma tenía su leve diferencia.
 
 **Resolución de retos**
-•	No pudimos resolver el bajo resultado de las métricas para los diferentes modelos, pero planteamos un posible camino de mejora basado en los resultados de cada modelo.
-•	Los problemas de librerías los solucionamos viendo las más usadas.
-•	Para el tema de decidir qué y cómo hacerlo. Tratamos de mantener las cosas simples sin probar la infinidad de posibles soluciones que hay afuera sino las más usadas.
-•	Para evaluar la calidad de los algoritmos se probaron variando los rangos de definición de los hiperparámetros y cambiando el método tokenizador y de lematización. Al final, nos quedamos con los que nos dieron mejores métricas.
+• No pudimos resolver el bajo resultado de las métricas para los diferentes modelos, pero planteamos un posible camino de mejora basado en los resultados de cada modelo.
+• Los problemas de librerías los solucionamos viendo las más usadas.
+• Para el tema de decidir qué y cómo hacerlo. Tratamos de mantener las cosas simples sin probar la infinidad de posibles soluciones que hay afuera sino las más usadas.
+• Para evaluar la calidad de los algoritmos se probaron variando los rangos de definición de los hiperparámetros y cambiando el método tokenizador y de lematización. Al final, nos quedamos con los que nos dieron mejores métricas.
 
 **Mejoras para la siguiente entrega**
-•	Seguir las recomendaciones de nuestras validadoras de Estadística: Usar más gráficas para presentar los resultados y mantener un lenguaje no muy técnico.
-•	Preguntar a expertos como los profesores o monitores si las métricas de nuestros modelos tienen sentido. 
-•	Explorar en la documentación cómo mejorar este tipo de algoritmos.
+• Seguir las recomendaciones de nuestras validadoras de Estadística: Usar más gráficas para presentar los resultados y mantener un lenguaje no muy técnico.
+• Preguntar a expertos como los profesores o monitores si las métricas de nuestros modelos tienen sentido. 
+• Explorar en la documentación cómo mejorar este tipo de algoritmos.
