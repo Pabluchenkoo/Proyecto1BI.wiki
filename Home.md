@@ -3,9 +3,11 @@
 ## Entendimiento del negocio y enfoque analítico
 
 **Oportunidad/problema Negocio**
+
 La oportunidad de negocio consiste en mejorar la atracción turística en Colombia mediante el análisis de las características de los sitios turísticos. El problema radica en identificar qué aspectos hacen atractivos a estos sitios para los turistas y cuáles son aquellos que reciben bajas recomendaciones, afectando así el número de visitantes. Además, se busca determinar la calificación que tendrá un sitio turístico por parte de los turistas, lo que permitirá aplicar estrategias para mejorar su popularidad y fomentar el turismo.
 
 **Enfoque analítico (descripción desde el punto de vista de aprendizaje automático) técnicas y algoritmos propuestos**
+
 Un algoritmo de clasificación es una técnica de aprendizaje automático que se utiliza para categorizar o etiquetar datos en diferentes clases o categorías. Este modelo se utiliza luego para asignar automáticamente clases a nuevos ejemplos basándose en sus características. En este caso, queremos asignar la calificación de cada uno de los reviews recibidos dentro de un rango de 1-5.
 
 Técnicas usadas:
@@ -25,14 +27,17 @@ Algoritmos usados:
 A lo largo del documento word se explicará por qué se definieron estos algoritmos y cómo funcionan.
 
 **Organización y rol dentro de ella que se beneficia con la oportunidad definida**
+
 - **Ministerio de Comercio, Industria y Turismo de Colombia:** Podría utilizar los resultados del análisis para comprender mejor qué características de los sitios turísticos atraen a los turistas y cómo estas características pueden influir en el turismo en diferentes regiones del país.
 - **Cadenas hoteleras como Hilton, Hoteles Estelar, Holiday Inn y hoteles pequeños:** Estas empresas podrían utilizar los resultados del análisis para optimizar su marketing y promoción, adaptando sus mensajes y servicios para atraer a los turistas que están interesados en las características específicas que ofrecen.
 - **Asociación Hotelera y Turística de Colombia (COTELCO):** Podría utilizar la información obtenida para identificar tendencias y patrones en las preferencias de los turistas y ajustar sus servicios y ofertas para satisfacer mejor las necesidades de los visitantes.
 - **Turistas locales y extranjeros:** Los turistas podrían beneficiarse de la información generada por el análisis para tomar decisiones más informadas sobre qué sitios turísticos visitar y qué experiencias buscar durante sus viajes.
 
 **Contacto con experto externo al proyecto y detalles de la planeación**
+
 En este caso, trabajamos de la mano con Sofia Vargas Cuitiva y Yanin Lorena Figueroa Vega, que son estudiantes del curso de Estadística. 
 Las reuniones se dieron el 01 de abril y 06 de abril. En la primera reunión se definió el cómo se manejaría el proyecto. Se definieron los roles y fechas para poder mostrar la solución al caso. En la última fecha, como equipo, mostramos los resultados de nuestro modelo a través de explicar desde qué es un enfoque de clasificación, por qué limpiamos los datos de la manera que lo hicimos hasta llegar a explicar lo más sencillo posible, cada uno de los algoritmos usados. Al final de esa última recibimos feedback por parte de ambas chicas. 
+
 Por un lado, nos comentaron que les gustaron los ejemplos cotidianos. Por otro lado, comentaron que podemos mejorar un poco el lenguaje y no mostrar el notebook sino solo gráficas o cosas más sencillas de leer para facilitar el entendimiento de nuestra solución.
 
 ## Trabajo en equipo
