@@ -1,4 +1,5 @@
 # Proyecto #1 Grupo17
+# Etapa 1
 ## Entendimiento del negocio y enfoque analítico
 
 **Oportunidad/problema Negocio**
@@ -74,9 +75,11 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 
 Video Etapa 1: https://youtu.be/xHs-veX8CaA
 
-Video Etapa 2: https://youtu.be/qipxlpbE0TU
-
 [Documento Word Etapa 1](https://github.com/Pabluchenkoo/Proyecto1BI/files/14900096/Proyecto1-Entrega1-BI.docx)
+
+# Etapa 2
+
+Video Etapa 2: https://youtu.be/qipxlpbE0TU
 
 [PDF Entrega Etapa 2]()
 
