@@ -80,3 +80,4 @@ Video: https://youtu.be/xHs-veX8CaA
 
 ## Front: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
 ## Back: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
+## Enlace despliegue GCP: [Pipeline](http://34.125.133.69/)
