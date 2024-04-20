@@ -83,6 +83,9 @@ Video Etapa 2: https://youtu.be/qipxlpbE0TU
 
 [PDF Entrega Etapa 2](https://github.com/Pabluchenkoo/Proyecto1BI/files/15049821/2024_1_Proyecto1.2.pdf)
 
+Presentación usada en Etapa 1 & 2 para mostrar las conclusiones
+[Presentación de conclusiones](https://github.com/Pabluchenkoo/Proyecto1BI/files/15050001/pttx_BI_ryan_reinolds.pdf)
+
 
 ## Front: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
 ## Back: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
