@@ -1,5 +1,5 @@
 # Proyecto #1 Grupo17
-
+#Etapa 1
 ## Entendimiento del negocio y enfoque analítico
 
 **Oportunidad/problema Negocio**
@@ -77,7 +77,7 @@ Video: https://youtu.be/xHs-veX8CaA
 
 [Documento Word](https://github.com/Pabluchenkoo/Proyecto1BI/files/14900096/Proyecto1-Entrega1-BI.docx)
 
-
+#Etapa 2
 ## Front: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
 ## Back: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
 ## Enlace despliegue GCP: [Pipeline](http://34.125.133.69/)
