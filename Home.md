@@ -81,7 +81,7 @@ Video Etapa 1: https://youtu.be/xHs-veX8CaA
 
 Video Etapa 2: https://youtu.be/qipxlpbE0TU
 
-[PDF Entrega Etapa 2]()
+[PDF Entrega Etapa 2](https://github.com/Pabluchenkoo/Proyecto1BI/files/15049801/2024_1_Proyecto1.pdf)
 
 ## Front: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
 ## Back: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
