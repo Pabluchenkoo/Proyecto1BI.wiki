@@ -76,3 +76,7 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 Video: https://youtu.be/xHs-veX8CaA
 
 [Documento Word](https://github.com/Pabluchenkoo/Proyecto1BI/files/14900096/Proyecto1-Entrega1-BI.docx)
+
+
+## Front: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
+## Back: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
