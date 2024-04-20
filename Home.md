@@ -73,9 +73,11 @@ La limpieza y procesamiento de los datos fue hecha en conjunto. Las decisiones d
 * Explorar en la documentación cómo mejorar este tipo de algoritmos.
 
 Video Etapa 1: https://youtu.be/xHs-veX8CaA
+
 Video Etapa 2: https://youtu.be/qipxlpbE0TU
 
 [Documento Word Etapa 1](https://github.com/Pabluchenkoo/Proyecto1BI/files/14900096/Proyecto1-Entrega1-BI.docx)
+
 [PDF Entrega Etapa 2]()
 
 ## Front: [Repositorio](https://github.com/Pabluchenkoo/PipelineBI_P1)
